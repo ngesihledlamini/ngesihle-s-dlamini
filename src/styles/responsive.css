@@ -1,0 +1,32 @@
+/* Mobile-first defaults are defined in main.css and components.css. */
+
+@media (min-width: 40rem) {
+  :root {
+    --content-gutter: 2rem;
+  }
+
+  .site-header__navigation {
+    gap: var(--space-7);
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --content-gutter: 3rem;
+  }
+
+  .site-header {
+    padding-block: var(--space-6);
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .site-header__navigation {
+    gap: var(--space-4);
+    font-size: 0.65rem;
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
+}
