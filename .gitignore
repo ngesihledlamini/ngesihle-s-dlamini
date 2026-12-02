@@ -12,3 +12,5 @@ dist/
 # Test and coverage output
 coverage/
 test-results/
+# Dyad local files
+.dyad/screenshot/
