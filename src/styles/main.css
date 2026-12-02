@@ -1,21 +1,41 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
-  --color-background: #fcfcfb;
-  --color-surface: #f3f4f7;
-  --color-ink: #17181c;
-  --color-muted: #6d707b;
-  --color-line: #dedfe5;
-  --color-blue: #6b7fd7;
-  --color-blue-soft: #e6eaff;
-  --color-purple: #8c7bb8;
+  --color-background: #FFFFFF;
+  --color-text: #111827;
+  --color-soft-blue: #DCEBFA;
+  --color-muted-purple: #8B7BC8;
+  --color-light-grey: #F3F4F6;
+  --color-secondary-text: #6B7280;
+  --color-border: #E5E7EB;
+  --color-focus: #4F46E5;
+
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-body: 'Montserrat', Arial, sans-serif;
-  --content-width: 1180px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
   --space-section: clamp(5rem, 12vw, 10rem);
+
+  --border-width: 1px;
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
+
+  --content-width: 1180px;
+  --content-gutter: 1.5rem;
+  --transition-fast: 180ms ease;
+  --transition-standard: 240ms ease;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -24,86 +44,56 @@ html {
 }
 
 body {
+  min-width: 320px;
   margin: 0;
-  color: var(--color-ink);
+  color: var(--color-text);
   background: var(--color-background);
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.7;
+  text-rendering: optimizeLegibility;
 }
 
-a {
-  color: inherit;
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
 }
 
-.site-header,
-.hero,
-.content-placeholder,
-.site-footer {
-  width: min(calc(100% - 3rem), var(--content-width));
-  margin-inline: auto;
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
 
-.site-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-block: 1.5rem;
+button {
+  cursor: pointer;
 }
 
-.site-header__brand {
-  color: var(--color-ink);
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-weight: 700;
-  text-decoration: none;
+::selection {
+  color: var(--color-text);
+  background: var(--color-soft-blue);
 }
 
-.site-header__navigation {
-  display: flex;
-  gap: 2rem;
-  color: var(--color-muted);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.site-header__navigation a,
-.site-footer a {
-  text-decoration: none;
-  transition: color 180ms ease;
-}
-
-.site-header__navigation a:hover,
-.site-footer a:hover {
-  color: var(--color-blue);
-}
-
-.hero {
-  min-height: 68vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding-block: var(--space-section);
-}
-
-.eyebrow {
-  margin: 0 0 1rem;
-  color: var(--color-blue);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
 }
 
 h1,
-h2 {
-  max-width: 12ch;
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin: 0;
+  color: var(--color-text);
   font-family: var(--font-heading);
   font-weight: 600;
   line-height: 1.1;
+  text-wrap: balance;
 }
 
 h1 {
@@ -116,48 +106,33 @@ h2 {
   letter-spacing: -0.035em;
 }
 
-.hero__intro {
-  max-width: 34rem;
-  margin: 2rem 0 0;
-  color: var(--color-muted);
-  font-size: clamp(1.05rem, 2vw, 1.35rem);
+h3 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
 }
 
-.content-placeholder {
-  border-top: 1px solid var(--color-line);
-  padding-block: var(--space-section);
+p {
+  margin: 0;
 }
 
-.content-placeholder p:last-child {
-  max-width: 32rem;
-  margin: 2rem 0 0;
-  color: var(--color-muted);
+a {
+  color: inherit;
 }
 
-.site-footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  border-top: 1px solid var(--color-line);
-  padding-block: 2rem;
-  color: var(--color-muted);
-  font-size: 0.8rem;
+:where(a, button) {
+  -webkit-tap-highlight-color: transparent;
 }
 
-@media (max-width: 640px) {
-  .site-header,
-  .hero,
-  .content-placeholder,
-  .site-footer {
-    width: min(calc(100% - 2rem), var(--content-width));
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 
-  .site-header__navigation {
-    gap: 1rem;
-    font-size: 0.65rem;
-  }
-
-  .site-footer {
-    flex-direction: column;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
