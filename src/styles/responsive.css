@@ -51,6 +51,16 @@
     width: 100%;
   }
 
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    padding-block: var(--space-8);
+  }
+
+  .about-section__heading h2 {
+    max-width: 12ch;
+  }
+
   .site-footer {
     flex-direction: column;
   }
