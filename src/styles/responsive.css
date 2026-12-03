@@ -36,8 +36,30 @@
     background: var(--color-soft-blue);
   }
 
+  .hero {
+    min-height: auto;
+    padding-block: var(--space-8);
+  }
+
+  .hero__actions {
+    align-items: stretch;
+    flex-direction: column;
+    max-width: 20rem;
+  }
+
+  .hero__actions .button {
+    width: 100%;
+  }
+
   .site-footer {
     flex-direction: column;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .hero {
+    min-height: 62vh;
+    padding-block: var(--space-8);
   }
 }
 

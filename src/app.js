@@ -16,9 +16,15 @@ export function renderApp(root) {
     </header>
 
     <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow">Portfolio foundation</p>
-      <h1 id="hero-title">Ngesihle Dlamini</h1>
-      <p class="hero__intro">A thoughtful, editorial portfolio experience is taking shape.</p>
+      <p class="eyebrow">Computer &amp; Data Scientist</p>
+      <h1 id="hero-title">Ngesihle Dlamini.</h1>
+      <p class="hero__headline">Computer Science Student and Aspiring Data Scientist &amp; Business Intelligence Analyst</p>
+      <p class="hero__meta">Level 100 Computer Science student at Academic City University, Ghana.</p>
+      <p class="hero__intro">I am interested in building thoughtful technology and exploring data science, business intelligence, artificial intelligence and software development.</p>
+      <div class="hero__actions">
+        <a class="button" href="#projects">View Projects</a>
+        <a class="button button--secondary" href="#contact">Get in Touch</a>
+      </div>
     </section>
 
     <section class="content-placeholder" id="about" aria-labelledby="about-title">
