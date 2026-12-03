@@ -1,6 +1,47 @@
 /* Mobile-first defaults are defined in main.css and components.css. */
 
-@media (min-width: 40rem) {
+@media (max-width: 47.99rem) {
+  .site-header__menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .site-header__navigation {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% - var(--space-2));
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    padding: var(--space-2) 0;
+    border-top: var(--border-width) solid var(--color-border);
+    border-bottom: var(--border-width) solid var(--color-border);
+    color: var(--color-text);
+    background: var(--color-background);
+  }
+
+  .site-header__navigation.is-open {
+    display: flex;
+  }
+
+  .site-header__navigation a {
+    width: 100%;
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .site-header__navigation a:hover {
+    background: var(--color-soft-blue);
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 48rem) {
   :root {
     --content-gutter: 2rem;
   }
@@ -17,16 +58,5 @@
 
   .site-header {
     padding-block: var(--space-6);
-  }
-}
-
-@media (max-width: 39.99rem) {
-  .site-header__navigation {
-    gap: var(--space-4);
-    font-size: 0.65rem;
-  }
-
-  .site-footer {
-    flex-direction: column;
   }
 }

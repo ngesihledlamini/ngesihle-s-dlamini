@@ -7,6 +7,7 @@
 }
 
 .site-header {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -24,6 +25,27 @@
 
 .site-header__brand:hover {
   color: var(--color-muted-purple);
+}
+
+.site-header__menu-toggle {
+  display: none;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  color: var(--color-text);
+  background: var(--color-background);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.site-header__menu-toggle:hover {
+  border-color: var(--color-muted-purple);
+  color: var(--color-muted-purple);
+  background: var(--color-soft-blue);
 }
 
 .site-header__navigation {

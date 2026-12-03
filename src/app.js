@@ -1,10 +1,16 @@
 export function renderApp(root) {
   root.innerHTML = `
-    <header class="site-header">
-      <a class="site-header__brand" href="/" aria-label="Ngesihle Dlamini home">ND</a>
-      <nav class="site-header__navigation" aria-label="Main navigation">
+    <header class="site-header" id="home">
+      <a class="site-header__brand" href="#home" aria-label="Ngesihle Dlamini home">ND</a>
+      <button class="site-header__menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Open navigation">
+        <span aria-hidden="true">Menu</span>
+      </button>
+      <nav class="site-header__navigation" id="main-navigation" aria-label="Main navigation">
         <a href="#about">About</a>
+        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -23,7 +29,37 @@ export function renderApp(root) {
 
     <footer class="site-footer" id="contact">
       <span>© ${new Date().getFullYear()} Ngesihle Dlamini</span>
-      <a href="#hero-title">Back to top</a>
+      <a href="#home">Back to top</a>
     </footer>
   `;
+
+  setupMobileNavigation(root);
+}
+
+function setupMobileNavigation(root) {
+  const menuToggle = root.querySelector('.site-header__menu-toggle');
+  const navigation = root.querySelector('#main-navigation');
+  const navigationLinks = navigation.querySelectorAll('a');
+
+  const setMenuState = (isOpen) => {
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    navigation.classList.toggle('is-open', isOpen);
+  };
+
+  menuToggle.addEventListener('click', () => {
+    const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+    setMenuState(!isOpen);
+  });
+
+  navigationLinks.forEach((link) => {
+    link.addEventListener('click', () => setMenuState(false));
+  });
+
+  root.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      setMenuState(false);
+      menuToggle.focus();
+    }
+  });
 }
