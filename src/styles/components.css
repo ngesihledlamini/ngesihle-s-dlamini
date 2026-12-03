@@ -1,6 +1,6 @@
 .site-header,
 .hero,
-.content-placeholder,
+.about-section,
 .site-footer {
   width: min(calc(100% - (var(--content-gutter) * 2)), var(--content-width));
   margin-inline: auto;
@@ -116,15 +116,26 @@
   margin-top: var(--space-7);
 }
 
-.content-placeholder {
+.about-section {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.7fr) minmax(0, 1.3fr);
+  gap: clamp(var(--space-7), 10vw, var(--space-section));
   border-top: var(--border-width) solid var(--color-border);
   padding-block: var(--space-section);
 }
 
-.content-placeholder p:last-child {
-  max-width: 32rem;
-  margin-top: var(--space-6);
+.about-section__heading h2 {
+  max-width: 10ch;
+}
+
+.about-section__content {
+  max-width: 42rem;
   color: var(--color-secondary-text);
+  font-size: 1rem;
+}
+
+.about-section__content p + p {
+  margin-top: var(--space-5);
 }
 
 .site-footer {

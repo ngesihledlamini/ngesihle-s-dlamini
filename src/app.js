@@ -18,19 +18,24 @@ export function renderApp(root) {
     <section class="hero" aria-labelledby="hero-title">
       <p class="eyebrow">Computer &amp; Data Scientist</p>
       <h1 id="hero-title">Ngesihle Dlamini.</h1>
-      <p class="hero__headline">Computer Science Student and Aspiring Data Scientist &amp; Business Intelligence Analyst</p>
+      <p class="hero__headline">Aspiring Computer & Data Scientist</p>
       <p class="hero__meta">Level 100 Computer Science student at Academic City University, Ghana.</p>
-      <p class="hero__intro">I am interested in building thoughtful technology and exploring data science, business intelligence, artificial intelligence and software development.</p>
+      <p class="hero__intro">I build user-centred digital tools, from websites to data-driven solutions, that solve everyday problems for people and small businesses. I am from Eswatini, and I use computer science and data science to turn everyday problems into simple solutions.</p>
       <div class="hero__actions">
         <a class="button" href="#projects">View Projects</a>
         <a class="button button--secondary" href="#contact">Get in Touch</a>
       </div>
     </section>
 
-    <section class="content-placeholder" id="about" aria-labelledby="about-title">
-      <p class="eyebrow">The next chapter</p>
-      <h2 id="about-title">A clear foundation for meaningful work.</h2>
-      <p>Public portfolio sections and the secure content management experience will be developed incrementally.</p>
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-section__heading">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">A little about me.</h2>
+      </div>
+      <div class="about-section__content">
+        <p>I am Ngesihle Sizwangaye Dlamini, a Computer Science student at Academic City University, from the Kingdom of Eswatini. My studies have deepened my interest in how technology, data and intelligent systems can be used to understand practical problems and help solve them thoughtfully.</p>
+        <p>My work is driven by one question: how can technology solve an everyday problem for the person who actually faces it? That is why I start with how a business really operates before I design anything, and why I am interested in the data behind it, such as which products sell and when, so that business owners can make better-informed decisions.</p>
+      </div>
     </section>
 
     <footer class="site-footer" id="contact">
