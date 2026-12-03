@@ -1,6 +1,7 @@
 .site-header,
 .hero,
 .about-section,
+.skills-section,
 .site-footer {
   width: min(calc(100% - (var(--content-gutter) * 2)), var(--content-width));
   margin-inline: auto;
@@ -136,6 +137,74 @@
 
 .about-section__content p + p {
   margin-top: var(--space-5);
+}
+
+.skills-section {
+  border-top: var(--border-width) solid var(--color-border);
+  padding-block: var(--space-section);
+}
+
+.skills-section__intro {
+  max-width: 44rem;
+}
+
+.skills-section__intro h2 {
+  max-width: 14ch;
+}
+
+.skills-section__intro > p:last-child {
+  max-width: 40rem;
+  margin-top: var(--space-5);
+  color: var(--color-secondary-text);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+  margin-top: var(--space-8);
+}
+
+.skill-category {
+  min-width: 0;
+  padding: var(--space-5);
+  border: var(--border-width) solid var(--color-border);
+  border-top: 3px solid var(--color-muted-purple);
+  background: var(--color-light-grey);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.skill-category:hover {
+  border-color: var(--color-muted-purple);
+  background: var(--color-soft-blue);
+}
+
+.skill-category h3 {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0;
+  margin: var(--space-5) 0 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  color: var(--color-text);
+  background: var(--color-background);
+  font-size: 0.8rem;
+  line-height: 1.4;
 }
 
 .site-footer {

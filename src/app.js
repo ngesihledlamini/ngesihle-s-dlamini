@@ -38,6 +38,54 @@ export function renderApp(root) {
       </div>
     </section>
 
+    <section class="skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="skills-section__intro">
+        <p class="eyebrow">Technical skills</p>
+        <h2 id="skills-title">Technologies and tools I work with.</h2>
+        <p>My technical interests span programming, web development, productivity and creative tools. I enjoy exploring different technologies and building a strong foundation for solving practical problems.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-category">
+          <h3>Web Development</h3>
+          <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3>Programming</h3>
+          <ul class="skill-list">
+            <li>Python</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3>Office Productivity</h3>
+          <ul class="skill-list">
+            <li>Microsoft Excel</li>
+            <li>Microsoft Word</li>
+            <li>Microsoft PowerPoint</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3>Design and Creative Tools</h3>
+          <ul class="skill-list">
+            <li>Canva</li>
+            <li>Adobe Photoshop</li>
+            <li>GIMP</li>
+            <li>Figma</li>
+            <li>CapCut</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3>Development Tools</h3>
+          <ul class="skill-list">
+            <li>Visual Studio Code (VS Code)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <footer class="site-footer" id="contact">
       <span>© ${new Date().getFullYear()} Ngesihle Dlamini</span>
       <a href="#home">Back to top</a>
