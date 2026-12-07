@@ -70,6 +70,15 @@
     margin-top: var(--space-7);
   }
 
+  .projects-section {
+    padding-block: var(--space-8);
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    margin-top: var(--space-7);
+  }
+
   .site-footer {
     flex-direction: column;
   }
@@ -82,6 +91,10 @@
   }
 
   .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

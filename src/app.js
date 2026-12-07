@@ -1,4 +1,8 @@
+import { renderProjects } from './components/projects.js';
+
 export function renderApp(root) {
+  const projects = [];
+
   root.innerHTML = `
     <header class="site-header" id="home">
       <a class="site-header__brand" href="#home" aria-label="Ngesihle Dlamini home">ND</a>
@@ -83,6 +87,17 @@ export function renderApp(root) {
             <li>Visual Studio Code (VS Code)</li>
           </ul>
         </article>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="projects-section__intro">
+        <p class="eyebrow">Featured projects</p>
+        <h2 id="projects-title">Selected projects.</h2>
+        <p>A collection of projects, experiments and practical work that reflect my interests in technology, problem-solving and continuous learning.</p>
+      </div>
+      <div class="projects-grid" id="projects-list">
+        ${renderProjects(projects)}
       </div>
     </section>
 
