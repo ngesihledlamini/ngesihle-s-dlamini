@@ -79,6 +79,16 @@
     margin-top: var(--space-7);
   }
 
+  .experience-section {
+    padding-block: var(--space-8);
+  }
+
+  .experience-groups {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    margin-top: var(--space-7);
+  }
+
   .site-footer {
     flex-direction: column;
   }
@@ -96,6 +106,10 @@
 
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience-groups {
+    gap: var(--space-7);
   }
 }
 

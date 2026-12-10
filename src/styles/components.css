@@ -3,6 +3,7 @@
 .about-section,
 .skills-section,
 .projects-section,
+.experience-section,
 .site-footer {
   width: min(calc(100% - (var(--content-gutter) * 2)), var(--content-width));
   margin-inline: auto;
@@ -341,6 +342,92 @@
   color: var(--color-secondary-text);
   background: var(--color-light-grey);
   text-align: center;
+}
+
+.experience-section {
+  border-top: var(--border-width) solid var(--color-border);
+  padding-block: var(--space-section);
+}
+
+.experience-section__intro {
+  max-width: 44rem;
+}
+
+.experience-section__intro h2 {
+  max-width: 12ch;
+}
+
+.experience-section__intro > p:last-child {
+  max-width: 42rem;
+  margin-top: var(--space-5);
+  color: var(--color-secondary-text);
+}
+
+.experience-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(var(--space-7), 8vw, var(--space-section));
+  margin-top: var(--space-8);
+}
+
+.experience-group h3 {
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--color-muted-purple);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.experience-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.experience-entry {
+  position: relative;
+  padding: var(--space-5) 0 var(--space-5) var(--space-5);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.experience-entry::before {
+  position: absolute;
+  top: 1.75rem;
+  left: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 2px solid var(--color-muted-purple);
+  border-radius: 50%;
+  background: var(--color-background);
+  content: '';
+  transform: translateX(-50%);
+}
+
+.experience-entry h4 {
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.experience-entry p {
+  margin-top: var(--space-2);
+  color: var(--color-secondary-text);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.experience-entry time {
+  display: block;
+  margin-top: var(--space-2);
+  color: var(--color-muted-purple);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 .site-footer {

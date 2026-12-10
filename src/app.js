@@ -101,6 +101,73 @@ export function renderApp(root) {
       </div>
     </section>
 
+    <section class="experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="experience-section__intro">
+        <p class="eyebrow">Experience</p>
+        <h2 id="experience-title">Experience &amp; leadership.</h2>
+        <p>Through professional roles, campus responsibilities and volunteer initiatives, I have had opportunities to contribute, collaborate and develop my leadership experience.</p>
+      </div>
+
+      <div class="experience-groups">
+        <div class="experience-group">
+          <h3>Professional &amp; Campus Roles</h3>
+          <ol class="experience-list">
+            <li class="experience-entry">
+              <h4>Gym Manager</h4>
+              <p>African Leadership Academy Campus Job Program</p>
+              <time>2025–2026</time>
+            </li>
+            <li class="experience-entry">
+              <h4>CEO's Office Student Ambassador</h4>
+              <p>African Leadership Academy</p>
+              <time>2025–2026</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Finance Manager</h4>
+              <p>Imphilo Student Enterprise at African Leadership Academy</p>
+              <time>2025–2026</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Residential Assistant</h4>
+              <p>African Leadership Academy</p>
+              <time>2025–2026</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Economics Study Coach</h4>
+              <p>African Leadership Academy Campus Job Program</p>
+              <time>2025</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Sports and Recreation Intern</h4>
+              <p>African Leadership Academy Campus Job Program</p>
+              <time>2024–2025</time>
+            </li>
+          </ol>
+        </div>
+
+        <div class="experience-group">
+          <h3>Volunteering &amp; Leadership</h3>
+          <ol class="experience-list">
+            <li class="experience-entry">
+              <h4>Volunteer Staff</h4>
+              <p>Merck Life Science</p>
+              <time>2025</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Facilitator and Finance Manager</h4>
+              <p>BUILD-IN-A-BOX Camp</p>
+              <time>2025</time>
+            </li>
+            <li class="experience-entry">
+              <h4>Volunteer Motivational Speaker</h4>
+              <p>Young Climber Eswatini</p>
+              <time>2024</time>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
     <footer class="site-footer" id="contact">
       <span>© ${new Date().getFullYear()} Ngesihle Dlamini</span>
       <a href="#home">Back to top</a>
