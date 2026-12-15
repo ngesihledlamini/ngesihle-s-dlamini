@@ -187,10 +187,10 @@ export function renderApp(root) {
         <article class="education-entry">
           <div class="education-entry__heading">
             <p class="education-entry__status">Completed</p>
-            <h3>African Leadership Academy</h3>
+            <h3>African Leadership Academy — South Africa</h3>
           </div>
           <div class="education-entry__details">
-            <p>Cambridge International AS &amp; A Levels.</p>
+            <p>Cambridge International AS &amp; A Levels. (CAIE)</p>
             <time>Graduated 2026</time>
           </div>
         </article>
