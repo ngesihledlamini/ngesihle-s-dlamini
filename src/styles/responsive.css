@@ -93,6 +93,24 @@
     padding-block: var(--space-8);
   }
 
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    padding-block: var(--space-8);
+  }
+
+  .contact-section__intro h2 {
+    max-width: 12ch;
+  }
+
+  .contact-details {
+    margin-top: var(--space-7);
+  }
+
+  .contact-form-panel {
+    padding: var(--space-5);
+  }
+
   .education-list {
     margin-top: var(--space-7);
   }
@@ -128,6 +146,11 @@
 
   .experience-groups {
     gap: var(--space-7);
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
   }
 }
 

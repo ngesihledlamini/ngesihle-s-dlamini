@@ -1,4 +1,5 @@
 import { renderProjects } from './components/projects.js';
+import { setupContactForm } from './components/contact.js';
 
 export function renderApp(root) {
   const projects = [];
@@ -207,13 +208,75 @@ export function renderApp(root) {
       </div>
     </section>
 
-    <footer class="site-footer" id="contact">
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-section__intro">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let’s start a conversation.</h2>
+        <p>If you would like to connect about an opportunity, collaboration or project, you can reach me through the details below.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <h3>Primary email</h3>
+            <a class="link" href="mailto:ngesihledlamini05@gmail.com">ngesihledlamini05@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <h3>Other email addresses</h3>
+            <ul class="contact-detail__list">
+              <li><span>Academic</span> <a class="link" href="mailto:ngesihle.dlamini@acity.edu.gh">ngesihle.dlamini@acity.edu.gh</a></li>
+              <li><span>Alumni</span> <a class="link" href="mailto:ndlamini24@alumni.alastudents.org">ndlamini24@alumni.alastudents.org</a></li>
+            </ul>
+          </div>
+          <div class="contact-detail">
+            <h3>Phone</h3>
+            <a class="link" href="tel:+26878054969">+268 7805 4969</a>
+          </div>
+          <div class="contact-detail">
+            <h3>Professional profiles</h3>
+            <div class="contact-profile-links">
+              <a class="link" href="https://www.linkedin.com/in/ngesihledlamini/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a class="link" href="https://github.com/ngesihledlamini" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-panel">
+        <p class="contact-form-panel__note">Send a message</p>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">Full name <span aria-hidden="true">*</span></label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error">
+            <p class="form-field__error" id="contact-name-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email address <span aria-hidden="true">*</span></label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
+            <p class="form-field__error" id="contact-email-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+            <input id="contact-subject" name="subject" type="text" required aria-describedby="contact-subject-error">
+            <p class="form-field__error" id="contact-subject-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="6" required aria-describedby="contact-message-error"></textarea>
+            <p class="form-field__error" id="contact-message-error"></p>
+          </div>
+          <div class="contact-form__feedback" id="contact-form-feedback" role="status" aria-live="polite"></div>
+          <button class="button contact-form__submit" type="submit">Prepare message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
       <span>© ${new Date().getFullYear()} Ngesihle Dlamini</span>
       <a href="#home">Back to top</a>
     </footer>
   `;
 
   setupMobileNavigation(root);
+  setupContactForm(root);
 }
 
 function setupMobileNavigation(root) {
