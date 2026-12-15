@@ -168,6 +168,45 @@ export function renderApp(root) {
       </div>
     </section>
 
+    <section class="education-section" id="education" aria-labelledby="education-title">
+      <div class="education-section__intro">
+        <p class="eyebrow">Education</p>
+        <h2 id="education-title">Education and learning.</h2>
+      </div>
+      <div class="education-list">
+        <article class="education-entry education-entry--current">
+          <div class="education-entry__heading">
+            <p class="education-entry__status">Currently studying</p>
+            <h3>Academic City University — Ghana</h3>
+          </div>
+          <div class="education-entry__details">
+            <p>Bachelor of Science (BSc) in Computer Science.</p>
+            <time>2026 - 2030</time>
+          </div>
+        </article>
+        <article class="education-entry">
+          <div class="education-entry__heading">
+            <p class="education-entry__status">Completed</p>
+            <h3>African Leadership Academy</h3>
+          </div>
+          <div class="education-entry__details">
+            <p>Cambridge International AS &amp; A Levels.</p>
+            <time>Graduated 2026</time>
+          </div>
+        </article>
+        <article class="education-entry">
+          <div class="education-entry__heading">
+            <p class="education-entry__status">Completed</p>
+            <h3>Manzini Nazarene High School — Eswatini</h3>
+          </div>
+          <div class="education-entry__details">
+            <p>Eswatini General Certificate of Secondary Education (EGCSE).</p>
+            <time>Graduated 2023</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <footer class="site-footer" id="contact">
       <span>© ${new Date().getFullYear()} Ngesihle Dlamini</span>
       <a href="#home">Back to top</a>

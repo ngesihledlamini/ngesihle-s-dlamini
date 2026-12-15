@@ -4,6 +4,7 @@
 .skills-section,
 .projects-section,
 .experience-section,
+.education-section,
 .site-footer {
   width: min(calc(100% - (var(--content-gutter) * 2)), var(--content-width));
   margin-inline: auto;
@@ -428,6 +429,73 @@
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.04em;
+}
+
+.education-section {
+  border-top: var(--border-width) solid var(--color-border);
+  padding-block: var(--space-section);
+}
+
+.education-section__intro h2 {
+  max-width: 12ch;
+}
+
+.education-list {
+  max-width: 58rem;
+  margin-top: var(--space-8);
+  margin-left: auto;
+}
+
+.education-entry {
+  display: grid;
+  grid-template-columns: minmax(13rem, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-7);
+  padding: var(--space-6) 0;
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.education-entry:last-child {
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.education-entry--current {
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--color-muted-purple);
+  background: var(--color-soft-blue);
+}
+
+.education-entry__status {
+  margin-bottom: var(--space-3);
+  color: var(--color-muted-purple);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.education-entry:not(.education-entry--current) .education-entry__status {
+  color: var(--color-secondary-text);
+}
+
+.education-entry h3 {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.education-entry__details p {
+  color: var(--color-secondary-text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.education-entry__details time {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--color-text);
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .site-footer {

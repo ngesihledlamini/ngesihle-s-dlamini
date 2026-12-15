@@ -89,6 +89,24 @@
     margin-top: var(--space-7);
   }
 
+  .education-section {
+    padding-block: var(--space-8);
+  }
+
+  .education-list {
+    margin-top: var(--space-7);
+  }
+
+  .education-entry {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    padding-block: var(--space-5);
+  }
+
+  .education-entry--current {
+    padding: var(--space-5);
+  }
+
   .site-footer {
     flex-direction: column;
   }
